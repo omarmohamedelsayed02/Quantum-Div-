@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Div - نبني مستقبل البرمجيات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-card">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold neon-text">Quantum Div</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-blue-400 transition-colors">الرئيسية</a>
+                    <a href="#about" class="hover:text-blue-400 transition-colors">من نحن</a>
+                    <a href="#services" class="hover:text-blue-400 transition-colors">الخدمات</a>
+                    <a href="#portfolio" class="hover:text-blue-400 transition-colors">الأعمال</a>
+                    <a href="#team" class="hover:text-blue-400 transition-colors">الفريق</a>
+                    <a href="#contact" class="hover:text-blue-400 transition-colors">تواصل معنا</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="hero-title fade-up">نبني مستقبل البرمجيات</h1>
+            <p class="text-xl mb-8 fade-up" style="animation-delay: 0.2s">نحول أفكارك إلى حلول تقنية متطورة تقود التغيير في عالم التكنولوجيا</p>
+            <button class="particle-btn glass-card px-12 py-4 text-xl font-bold neon-border hover:bg-blue-600 transition-all fade-up" style="animation-delay: 0.4s">
+                ابدأ مشروعك الآن
+            </button>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">رحلتنا في عالم التكنولوجيا</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="glass-card p-8 ml-8 md:ml-16">
+                        <h3 class="text-2xl font-bold mb-4 text-blue-400">2020 - البداية</h3>
+                        <p class="text-gray-300">تأسيس Quantum Div برؤية واضحة لتطوير حلول برمجية مبتكرة</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="glass-card p-8 mr-8 md:mr-16">
+                        <h3 class="text-2xl font-bold mb-4 text-purple-400">2021 - النمو</h3>
+                        <p class="text-gray-300">تطوير أكثر من 50 مشروع ناجح وتوسيع فريق العمل</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="glass-card p-8 ml-8 md:ml-16">
+                        <h3 class="text-2xl font-bold mb-4 text-cyan-400">2022 - التطور</h3>
+                        <p class="text-gray-300">إطلاق منصات ذكية وحلول الذكاء الاصطناعي</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="glass-card p-8 mr-8 md:mr-16">
+                        <h3 class="text-2xl font-bold mb-4 text-pink-400">2023 - الريادة</h3>
+                        <p class="text-gray-300">أصبحنا من الشركات الرائدة في تطوير البرمجيات المتقدمة</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="glass-card p-8 ml-8 md:ml-16">
+                        <h3 class="text-2xl font-bold mb-4 text-green-400">2030 - المستقبل</h3>
+                        <p class="text-gray-300">نواصل الابتكار مع تقنيات Web3 والواقع المعزز</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">خدماتنا المتطورة</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card tilt-card fade-up">
+                    <div class="text-6xl mb-6 text-center">🚀</div>
+                    <h3 class="text-2xl font-bold mb-4 text-blue-400">تطوير تطبيقات الويب</h3>
+                    <p class="text-gray-300 mb-6">تطبيقات ويب متقدمة باستخدام أحدث التقنيات مثل React و Vue.js</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• تطبيقات SPA متقدمة</li>
+                        <li>• تصميم متجاوب</li>
+                        <li>• أداء عالي وسرعة تحميل</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card tilt-card fade-up" style="animation-delay: 0.2s">
+                    <div class="text-6xl mb-6 text-center">📱</div>
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">تطبيقات الهاتف المحمول</h3>
+                    <p class="text-gray-300 mb-6">تطبيقات iOS و Android أصلية ومتعددة المنصات</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• Flutter & React Native</li>
+                        <li>• تطبيقات أصلية</li>
+                        <li>• تكامل مع APIs</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card tilt-card fade-up" style="animation-delay: 0.4s">
+                    <div class="text-6xl mb-6 text-center">🤖</div>
+                    <h3 class="text-2xl font-bold mb-4 text-cyan-400">الذكاء الاصطناعي</h3>
+                    <p class="text-gray-300 mb-6">حلول ذكية مدعومة بالذكاء الاصطناعي وتعلم الآلة</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• معالجة اللغات الطبيعية</li>
+                        <li>• رؤية الحاسوب</li>
+                        <li>• التحليل التنبؤي</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card tilt-card fade-up" style="animation-delay: 0.6s">
+                    <div class="text-6xl mb-6 text-center">☁️</div>
+                    <h3 class="text-2xl font-bold mb-4 text-green-400">الحوسبة السحابية</h3>
+                    <p class="text-gray-300 mb-6">بنية تحتية سحابية قابلة للتوسع وآمنة</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• AWS & Azure & GCP</li>
+                        <li>• DevOps & CI/CD</li>
+                        <li>• مراقبة وأمان</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card tilt-card fade-up" style="animation-delay: 0.8s">
+                    <div class="text-6xl mb-6 text-center">🔗</div>
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-400">البلوك تشين</h3>
+                    <p class="text-gray-300 mb-6">تطبيقات لامركزية وعقود ذكية متطورة</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• DApps تطوير</li>
+                        <li>• العقود الذكية</li>
+                        <li>• NFT منصات</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card tilt-card fade-up" style="animation-delay: 1s">
+                    <div class="text-6xl mb-6 text-center">🎮</div>
+                    <h3 class="text-2xl font-bold mb-4 text-pink-400">الواقع المعزز</h3>
+                    <p class="text-gray-300 mb-6">تجارب تفاعلية بالواقع المعزز والافتراضي</p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li>• AR/VR تطبيقات</li>
+                        <li>• تجارب تفاعلية</li>
+                        <li>• محاكاة ثلاثية الأبعاد</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tech Stack Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16 neon-text fade-up">التقنيات التي نستخدمها</h2>
+            
+            <div class="orbit-container fade-up">
+                <div class="orbit-center">Technology</div>
+                <div class="orbit-item" title="React">⚛️</div>
+                <div class="orbit-item" title="Node.js">🟢</div>
+                <div class="orbit-item" title="Python">🐍</div>
+                <div class="orbit-item" title="Flutter">💙</div>
+                <div class="orbit-item" title="AWS">☁️</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">أعمالنا المميزة</h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-up">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">🏪</div>
+                        <h3 class="text-2xl font-bold mb-4">منصة التجارة الإلكترونية</h3>
+                        <p class="text-gray-300">منصة متكاملة للتجارة الإلكترونية مع نظام دفع آمن وإدارة المخزون</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">تطوير منصة شاملة باستخدام React و Node.js</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-up" style="animation-delay: 0.2s">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">🏥</div>
+                        <h3 class="text-2xl font-bold mb-4">نظام إدارة المستشفيات</h3>
+                        <p class="text-gray-300">نظام شامل لإدارة المستشفيات مع الذكاء الاصطناعي للتشخيص</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">نظام متطور مع AI للمساعدة في التشخيص</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-up" style="animation-delay: 0.4s">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">🎓</div>
+                        <h3 class="text-2xl font-bold mb-4">منصة التعليم الإلكتروني</h3>
+                        <p class="text-gray-300">منصة تعليمية تفاعلية مع الواقع المعزز والذكاء الاصطناعي</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">تجربة تعليمية مبتكرة مع AR/VR</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-up" style="animation-delay: 0.6s">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">💰</div>
+                        <h3 class="text-2xl font-bold mb-4">تطبيق البنك الرقمي</h3>
+                        <p class="text-gray-300">تطبيق مصرفي آمن مع تقنيات البلوك تشين والأمان المتقدم</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">حلول مصرفية رقمية آمنة ومبتكرة</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-up" style="animation-delay: 0.8s">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">🚗</div>
+                        <h3 class="text-2xl font-bold mb-4">تطبيق النقل الذكي</h3>
+                        <p class="text-gray-300">منصة نقل ذكية مع تتبع GPS وذكاء اصطناعي لتحسين الطرق</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">حلول نقل ذكية مع AI لتحسين التجربة</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-up" style="animation-delay: 1s">
+                    <div class="p-8">
+                        <div class="text-6xl mb-4 text-center">🎮</div>
+                        <h3 class="text-2xl font-bold mb-4">لعبة الواقع المعزز</h3>
+                        <p class="text-gray-300">لعبة تفاعلية بالواقع المعزز مع تقنيات ثلاثية الأبعاد متطورة</p>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="text-2xl font-bold mb-4">تفاصيل المشروع</h4>
+                        <p class="mb-4">تجربة ألعاب مبتكرة مع AR/VR</p>
+                        <button class="glass-card px-6 py-2 neon-border">عرض المشروع</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team Section -->
+    <section id="team" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">فريق الخبراء</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-member fade-up">
+                    <div class="team-avatar bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-4xl">
+                        👨‍💻
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">أحمد محمد</h3>
+                    <p class="text-blue-400 mb-4">مطور Full Stack</p>
+                    <p class="text-gray-400 text-sm">خبرة 8 سنوات في تطوير التطبيقات المتقدمة</p>
+                </div>
+                
+                <div class="team-member fade-up" style="animation-delay: 0.2s">
+                    <div class="team-avatar bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center text-4xl">
+                        👩‍💻
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">فاطمة علي</h3>
+                    <p class="text-purple-400 mb-4">مطورة UI/UX</p>
+                    <p class="text-gray-400 text-sm">متخصصة في تصميم التجارب التفاعلية</p>
+                </div>
+                
+                <div class="team-member fade-up" style="animation-delay: 0.4s">
+                    <div class="team-avatar bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-4xl">
+                        👨‍🔬
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">محمد حسن</h3>
+                    <p class="text-cyan-400 mb-4">مهندس AI</p>
+                    <p class="text-gray-400 text-sm">خبير في الذكاء الاصطناعي وتعلم الآلة</p>
+                </div>
+                
+                <div class="team-member fade-up" style="animation-delay: 0.6s">
+                    <div class="team-avatar bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center text-4xl">
+                        👩‍🔧
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">سارة أحمد</h3>
+                    <p class="text-green-400 mb-4">مهندسة DevOps</p>
+                    <p class="text-gray-400 text-sm">متخصصة في البنية التحتية السحابية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">آراء عملائنا</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flip-card fade-up">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card">
+                            <div class="text-6xl mb-4">⭐⭐⭐⭐⭐</div>
+                            <h3 class="text-xl font-bold">شركة التقنية المتقدمة</h3>
+                            <p class="text-gray-400">عميل راضٍ جداً</p>
+                        </div>
+                        <div class="flip-card-back glass-card">
+                            <p class="text-lg mb-4">"فريق Quantum Div طور لنا منصة رائعة تجاوزت توقعاتنا. الجودة والاحترافية في أعلى مستوى."</p>
+                            <p class="text-blue-400 font-bold">- مدير التقنية</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flip-card fade-up" style="animation-delay: 0.2s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card">
+                            <div class="text-6xl mb-4">⭐⭐⭐⭐⭐</div>
+                            <h3 class="text-xl font-bold">مؤسسة الابتكار</h3>
+                            <p class="text-gray-400">شراكة ناجحة</p>
+                        </div>
+                        <div class="flip-card-back glass-card">
+                            <p class="text-lg mb-4">"التطبيق الذي طوروه لنا حقق نجاحاً باهراً وزاد من كفاءة عملنا بشكل كبير."</p>
+                            <p class="text-purple-400 font-bold">- الرئيس التنفيذي</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flip-card fade-up" style="animation-delay: 0.4s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card">
+                            <div class="text-6xl mb-4">⭐⭐⭐⭐⭐</div>
+                            <h3 class="text-xl font-bold">شركة المستقبل</h3>
+                            <p class="text-gray-400">تجربة مميزة</p>
+                        </div>
+                        <div class="flip-card-back glass-card">
+                            <p class="text-lg mb-4">"الحلول التقنية المبتكرة والدعم المستمر جعلنا نحقق أهدافنا بسرعة وكفاءة."</p>
+                            <p class="text-cyan-400 font-bold">- مدير المشاريع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 neon-text fade-up">تواصل معنا</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="fade-up">
+                    <h3 class="text-2xl font-bold mb-8">ابدأ مشروعك معنا</h3>
+                    <form class="space-y-6">
+                        <div class="floating-label">
+                            <input type="text" placeholder=" " required>
+                            <label>الاسم الكامل</label>
+                        </div>
+                        
+                        <div class="floating-label">
+                            <input type="email" placeholder=" " required>
+                            <label>البريد الإلكتروني</label>
+                        </div>
+                        
+                        <div class="floating-label">
+                            <input type="tel" placeholder=" " required>
+                            <label>رقم الهاتف</label>
+                        </div>
+                        
+                        <div class="floating-label">
+                            <textarea rows="5" placeholder=" " required></textarea>
+                            <label>تفاصيل المشروع</label>
+                        </div>
+                        
+                        <button type="submit" class="particle-btn w-full glass-card py-4 text-xl font-bold neon-border hover:bg-blue-600 transition-all">
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="fade-up" style="animation-delay: 0.2s">
+                    <div class="glass-card p-8 h-full">
+                        <h3 class="text-2xl font-bold mb-8">معلومات التواصل</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center ml-4">
+                                    📧
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">البريد الإلكتروني</h4>
+                                    <p class="text-gray-400">info@quantumdiv.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center ml-4">
+                                    📱
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">الهاتف</h4>
+                                    <p class="text-gray-400">+966 50 123 4567</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center ml-4">
+                                    📍
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">العنوان</h4>
+                                    <p class="text-gray-400">الرياض، المملكة العربية السعودية</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center ml-4">
+                                    🕒
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">ساعات العمل</h4>
+                                    <p class="text-gray-400">الأحد - الخميس: 9:00 - 18:00</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold mb-4">تابعنا على</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">📘</a>
+                                <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors">🐦</a>
+                                <a href="#" class="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center hover:bg-blue-900 transition-colors">💼</a>
+                                <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">📷</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="glass-card py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold neon-text mb-4">Quantum Div</h3>
+                    <p class="text-gray-400">نبني مستقبل البرمجيات بتقنيات متطورة وحلول مبتكرة</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">الخدمات</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">تطوير الويب</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">تطبيقات الهاتف</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">الذكاء الاصطناعي</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">البلوك تشين</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">الشركة</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">من نحن</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">الفريق</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">الوظائف</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">المدونة</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">الدعم</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">مركز المساعدة</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">الأسئلة الشائعة</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">تواصل معنا</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">الدعم التقني</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Quantum Div. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js">
+            </script>
+</body>
+</html>
